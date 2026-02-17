@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Table Design</title>
+    <style>
+        table {
+            border-collapse: collapse;
+            width: 350px;
+            background-color: #c1e67d;
+            text-align: center;
+            font-family: Arial, sans-serif;
+            border: 3px solid black;
+        }
+
+        th, td {
+            border: 2px solid black;
+            padding: 10px;
+            font-size: 22px;
+        }
+
+        th {
+            font-size: 32px;
+            font-weight: bold;
+        }
+
+        tfoot td {
+            font-size: 32px;
+            font-weight: bold;
+        }
+    </style>
+</head>
+<body>
+
+<table>
+    <tr>
+        <th colspan="2">Here is Header</th>
+    </tr>
+    <tr>
+        <td>2</td>
+        <td>3</td>
+    </tr>
+    <tr>
+        <td>4</td>
+        <td>5</td>
+    </tr>
+    <tfoot>
+        <tr>
+            <td colspan="2">Here is Footer</td>
+        </tr>
+    </tfoot>
+</table>
+
+</body>
+</html>
